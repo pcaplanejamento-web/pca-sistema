@@ -1,0 +1,44 @@
+<!-- faq.html — Seção de configuração de FAQs + Modal -->
+
+      <!-- Modal FAQ -->
+      <div id="faqModal" style="display:none;position:fixed;inset:0;z-index:1300;background:rgba(10,14,30,.5);backdrop-filter:blur(10px) saturate(140%);-webkit-backdrop-filter:blur(10px) saturate(140%);align-items:center;justify-content:center;">
+        <div style="background:var(--surface);border-radius:18px;padding:28px 32px;width:min(560px,94vw);max-height:90vh;overflow-y:auto;box-shadow:0 24px 60px rgba(0,0,0,.2);border:1px solid var(--border);animation:lgDrop .34s cubic-bezier(.22,1,.36,1) both;">
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:22px;">
+            <h3 id="faqModalTitulo" style="font-size:17px;font-weight:800;color:var(--text);margin:0;">Nova FAQ</h3>
+            <button onclick="faqFecharModal()" style="background:rgba(0,0,0,.06);border:none;cursor:pointer;border-radius:8px;width:30px;height:30px;display:flex;align-items:center;justify-content:center;color:var(--text-muted);transition:background .15s;">
+              <i data-lucide="x" style="width:14px;height:14px;"></i>
+            </button>
+          </div>
+
+          <input type="hidden" id="faqModalId">
+
+          <div style="display:flex;flex-direction:column;gap:16px;">
+            <div class="cfg-field">
+              <label class="cfg-label">Pergunta <span style="color:#ef4444;">*</span></label>
+              <input id="faqModalPergunta" type="text" class="cfg-input" placeholder="Ex: Como adicionar um item ao PCA?">
+            </div>
+            <div class="cfg-field">
+              <label class="cfg-label">Resposta <span style="color:#ef4444;">*</span></label>
+              <textarea id="faqModalResposta" class="cfg-input" rows="5"
+                style="resize:vertical;min-height:100px;line-height:1.6;"
+                placeholder="Escreva a resposta completa. Ela será exibida integralmente no chat."></textarea>
+            </div>
+            <div class="cfg-field">
+              <label class="cfg-label">Palavras-chave <span style="font-size:11px;font-weight:500;color:var(--text-muted);">(separadas por vírgula)</span></label>
+              <input id="faqModalKeywords" type="text" class="cfg-input" placeholder="Ex: pca, contratação, item, secretaria">
+              <small class="cfg-hint">Palavras-chave aumentam a precisão da busca inteligente no chat.</small>
+            </div>
+          </div>
+
+          <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:22px;">
+            <button onclick="faqFecharModal()"
+              style="padding:10px 20px;border-radius:10px;border:1.5px solid var(--border);background:var(--surface2);color:var(--text);font-size:13px;font-weight:600;cursor:pointer">
+              Cancelar
+            </button>
+            <button onclick="faqSalvar()" id="faqBtnSalvar"
+              style="padding:10px 22px;border-radius:10px;background:linear-gradient(135deg,#ea580c,#c2410c);color:#fff;border:none;font-size:13px;font-weight:700;cursor:pointerbox-shadow:0 3px 10px rgba(234,88,12,.28);">
+              Salvar FAQ
+            </button>
+          </div>
+        </div>
+      </div><!-- /faqModal -->

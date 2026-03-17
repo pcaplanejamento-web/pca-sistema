@@ -1,0 +1,21 @@
+<!-- dashboard.html — Seção principal do dashboard PCA -->
+<!-- Carregado via loadComponent('dashboard') em app.js -->
+
+<!--
+  Contém:
+  - Barra de status do Google Sheets (#gsStatus)
+  - KPI Grid (#kpiGrid) com indicadores do PCA
+  - Tabela de itens (#tabelaItens) com filtros e paginação
+  - Banner de ignoradas (#bannerIgnoradas)
+  - Tab bar (#tabBar) para navegação Dashboard / Documentos / Aprovação
+  
+  Nota: Este componente é altamente dinâmico.
+  O HTML estrutural fica no index.html.
+  Esta referência documenta as seções para facilitar manutenção.
+  
+  Elementos críticos:
+  - #kpiGrid         → KPIs calculados por atualizar() em ui.js
+  - #tabelaItens     → Renderizada por renderizarTabela() em ui.js
+  - #tabBar          → Navegação por mudarAba() em ui.js
+  - #filterBar       → Filtros aplicados por aplicarFiltrosTabela() em ui.js
+-->

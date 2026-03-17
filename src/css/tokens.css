@@ -1,0 +1,178 @@
+/* ═══════════════════════════════════════════════════════════
+   PCA Sistema — tokens.css
+   Variáveis CSS (Design Tokens), reset e tipografia base.
+   Este arquivo DEVE ser importado primeiro.
+═══════════════════════════════════════════════════════════ */
+
+
+
+/* =====================================================
+   LIQUID GLASS — DESIGN TOKENS
+   Sistema de variáveis completo para modo claro e escuro
+===================================================== */
+:root {
+  /* Cores base */
+  --bg:          #e8ecf4;
+  --surface:     rgba(255,255,255,0.62);
+  --surface2:    rgba(248,249,252,0.55);
+  --surface3:    rgba(236,238,245,0.50);
+  --border:      rgba(255,255,255,0.70);
+  --border-dim:  rgba(200,210,230,0.40);
+  --text:        #1a1f36;
+  --text-muted:  #6b7280;
+  --text-light:  #9ca3af;
+  --input-bg:    rgba(255,255,255,0.50);
+  --input-bord:  rgba(255,255,255,0.65);
+  --accent:      #4361ee;
+  --accent-2:    #3bc4c4;
+  --accent-soft: rgba(67,97,238,0.10);
+  --th-bg:       rgba(245,246,250,0.70);
+  --th-color:    #4b5563;
+  --row-even:    rgba(250,251,254,0.50);
+  --row-hover:   rgba(67,97,238,0.07);
+  --total-row:   rgba(236,238,245,0.60);
+  --hr:          rgba(232,234,242,0.60);
+  --hover:       rgba(67,97,238,0.07);
+  --card:        var(--surface);
+  --sidebar-w:   240px;
+
+  /* Liquid Glass — blur e profundidade */
+  --lg-blur:        18px;
+  --lg-blur-sm:      8px;
+  --lg-blur-md:     14px;
+  --lg-blur-lg:     28px;
+  --lg-blur-xl:     40px;
+  --lg-blur-compact: 24px; /* blur aumentado no header compacto */
+
+  /* Altura do header — publicada via JS; usada no banner sticky */
+  --hdr-h: 68px;
+
+  /* Superfícies translúcidas */
+  --lg-bg:          rgba(255,255,255,0.60);
+  --lg-bg-sm:       rgba(255,255,255,0.45);
+  --lg-bg-md:       rgba(255,255,255,0.70);
+  --lg-bg-strong:   rgba(255,255,255,0.82);
+  --lg-bg-overlay:  rgba(255,255,255,0.92);
+
+  /* Bordas e reflexo */
+  --lg-border:      rgba(255,255,255,0.75);
+  --lg-border-dim:  rgba(255,255,255,0.40);
+  --lg-border-low:  rgba(200,210,230,0.35);
+  --lg-shine-top:   rgba(255,255,255,0.95);
+  --lg-shine-bot:   rgba(255,255,255,0.18);
+
+  /* Sombras com tinta de acento */
+  --lg-shadow-sm:   0 2px 8px rgba(67,97,238,0.07),  0 1px 3px rgba(15,22,40,0.05);
+  --lg-shadow:      0 8px 28px rgba(67,97,238,0.10),  0 2px 8px rgba(15,22,40,0.06);
+  --lg-shadow-md:   0 16px 44px rgba(67,97,238,0.13), 0 4px 14px rgba(15,22,40,0.07);
+  --lg-shadow-lg:   0 24px 64px rgba(67,97,238,0.16), 0 8px 24px rgba(15,22,40,0.09);
+  --lg-shadow-xl:   0 36px 80px rgba(67,97,238,0.20), 0 12px 32px rgba(15,22,40,0.11);
+
+  /* Inset shine (linha de luz no topo) */
+  --lg-inset:       inset 0 1px 0 rgba(255,255,255,0.95), inset 0 -1px 0 rgba(255,255,255,0.15);
+  --lg-inset-sm:    inset 0 1px 0 rgba(255,255,255,0.80);
+
+  /* Radii */
+  --radius-sm:   12px;
+  --radius-md:   16px;
+  --radius-lg:   22px;
+  --radius-xl:   28px;
+  --radius:      12px;
+
+  /* Sombras legadas (mantidas para compatibilidade) */
+  --shadow-sm:   var(--lg-shadow-sm);
+  --shadow-md:   var(--lg-shadow);
+  --shadow-lg:   var(--lg-shadow-md);
+  --shadow:      var(--lg-shadow-sm);
+
+  /* Tipografia SF Pro */
+  --font-ui:     -apple-system, "SF Pro Display", "SF Pro Text", "Helvetica Neue", system-ui, sans-serif;
+  --font-mono:   "SF Mono", ui-monospace, "Cascadia Code", monospace;
+
+  /* Fundo ambiente */
+  --bg-mesh:
+    radial-gradient(ellipse 90% 70% at 15%  8%, rgba(67,97,238,0.09)  0%, transparent 55%),
+    radial-gradient(ellipse 70% 60% at 85% 85%, rgba(59,196,196,0.07)  0%, transparent 55%),
+    radial-gradient(ellipse 60% 50% at 55% 40%, rgba(139,92,246,0.05)  0%, transparent 50%),
+    radial-gradient(ellipse 80% 40% at 30% 70%, rgba(67,97,238,0.04)   0%, transparent 60%);
+}
+
+[data-theme="dark"] {
+  /* Cores base dark */
+  --bg:          #0b0f1a;
+  --surface:     rgba(22,27,39,0.72);
+  --surface2:    rgba(30,37,54,0.65);
+  --surface3:    rgba(37,45,66,0.60);
+  --border:      rgba(255,255,255,0.10);
+  --border-dim:  rgba(255,255,255,0.06);
+  --text:        #e8edf5;
+  --text-muted:  #7a8499;
+  --text-light:  #4a5568;
+  --input-bg:    rgba(22,27,39,0.65);
+  --input-bord:  rgba(255,255,255,0.12);
+  --accent:      #5b78ff;
+  --accent-2:    #3bc4c4;
+  --accent-soft: rgba(91,120,255,0.14);
+  --th-bg:       rgba(30,37,54,0.70);
+  --th-color:    #a0aec0;
+  --row-even:    rgba(26,32,48,0.50);
+  --row-hover:   rgba(91,120,255,0.09);
+  --total-row:   rgba(26,32,64,0.60);
+  --hr:          rgba(37,45,66,0.80);
+  --hover:       rgba(91,120,255,0.10);
+
+  /* Liquid Glass dark */
+  --lg-bg:          rgba(22,27,39,0.72);
+  --lg-bg-sm:       rgba(22,27,39,0.58);
+  --lg-bg-md:       rgba(22,27,39,0.80);
+  --lg-bg-strong:   rgba(16,20,30,0.88);
+  --lg-bg-overlay:  rgba(12,15,24,0.94);
+
+  --lg-border:      rgba(255,255,255,0.11);
+  --lg-border-dim:  rgba(255,255,255,0.06);
+  --lg-border-low:  rgba(255,255,255,0.04);
+  --lg-shine-top:   rgba(255,255,255,0.10);
+  --lg-shine-bot:   rgba(0,0,0,0.20);
+
+  --lg-shadow-sm:   0 2px 8px  rgba(0,0,0,0.28), 0 1px 3px  rgba(0,0,0,0.18);
+  --lg-shadow:      0 8px 28px rgba(0,0,0,0.36), 0 2px 8px  rgba(0,0,0,0.22);
+  --lg-shadow-md:   0 16px 44px rgba(0,0,0,0.44), 0 4px 14px rgba(0,0,0,0.26);
+  --lg-shadow-lg:   0 24px 64px rgba(0,0,0,0.52), 0 8px 24px rgba(0,0,0,0.30);
+  --lg-shadow-xl:   0 36px 80px rgba(0,0,0,0.60), 0 12px 32px rgba(0,0,0,0.35);
+
+  --lg-inset:       inset 0 1px 0 rgba(255,255,255,0.10), inset 0 -1px 0 rgba(0,0,0,0.22);
+  --lg-inset-sm:    inset 0 1px 0 rgba(255,255,255,0.08);
+
+  --shadow-sm:   var(--lg-shadow-sm);
+  --shadow-md:   var(--lg-shadow);
+  --shadow-lg:   var(--lg-shadow-md);
+  --shadow:      var(--lg-shadow-sm);
+
+  --bg-mesh:
+    radial-gradient(ellipse 90% 70% at 15%  8%, rgba(91,120,255,0.13) 0%, transparent 55%),
+    radial-gradient(ellipse 70% 60% at 85% 85%, rgba(59,196,196,0.09) 0%, transparent 55%),
+    radial-gradient(ellipse 60% 50% at 55% 40%, rgba(139,92,246,0.08) 0%, transparent 50%),
+    radial-gradient(ellipse 80% 40% at 30% 70%, rgba(91,120,255,0.06) 0%, transparent 60%);
+}
+
+/* =====================================================
+BASE — SF Pro + fundo Liquid Glass
+===================================================== */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  font-family: var(--font-ui);
+  background: var(--bg);
+  background-image: var(--bg-mesh);
+  background-attachment: fixed;
+  color: var(--text);
+  margin: 0;
+  transition: background 0.4s, color 0.3s;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* =====================================================
+HEADER — Liquid Glass
+===================================================== */

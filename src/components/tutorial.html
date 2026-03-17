@@ -1,0 +1,18 @@
+<!-- tutorial.html — Overlay e tooltip do tutorial interativo -->
+
+<!-- Tutorial overlay + tooltip (renderizados pelo módulo _tutorial) -->
+<div id="tutorialOverlay"></div>
+<div id="tutorialBanner">
+  <i data-lucide="graduation-cap" style="width:18px;height:18px;flex-shrink:0;opacity:.9;"></i>
+  <span>Passe o mouse sobre os elementos destacados</span>
+  <button onclick="tutorialProximo()" style="background:rgba(255,255,255,.20);">Pr&#xF3;ximo</button>
+  <button onclick="tutorialEncerrar()">Encerrar</button>
+</div>
+<div id="tutorialTooltip" class="tutorial-tooltip">
+  <div class="tutorial-tooltip-titulo" id="tutorialTitulo"></div>
+  <div class="tutorial-tooltip-texto" id="tutorialTexto"></div>
+</div>
+
+<!-- =====================================================
+SEÇÃO 3 — ESTRUTURA HTML
+===========================================
